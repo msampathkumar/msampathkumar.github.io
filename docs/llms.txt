@@ -91,6 +91,7 @@ Long-form analysis of agent architectures, protocols, and developer practice.
 
 Personal essays on leadership, principles, and craft.
 
+- [My Thoughts on the Other Side of the Exciting AI Revolution](https://msampathkumar.github.io/writing/personal/other-side-of-ai-revolution/): A raw reflection on AI hype, resilient systems, quick money vs. wisdom, and a note to senior engineers and young leaders.
 - [The Two Lenses of Leadership: Operational Fixes vs. Strategic Bets](https://msampathkumar.github.io/writing/personal/two-lenses-of-leadership/): A framework for balancing empathy and directness.
 - [How to Spot an Ineffective Manager or Leader](https://msampathkumar.github.io/writing/personal/spot-fake-leaders/): Field notes on identifying weak leadership early.
 - [Sky, Sea, and Truth](https://msampathkumar.github.io/writing/personal/sky-sea-truth/): A short poem.

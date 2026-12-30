@@ -63,6 +63,7 @@ Essays, guides, and notes — organized by topic and reverse-chronological order
 
 ## 💡 Personal & Reflections
 
+- **`Dec 30, 2026`** — [My Thoughts on the Other Side of the Exciting AI Revolution](personal/other-side-of-ai-revolution/index.md)
 - **`Jan 28, 2026`** — [The Two Lenses of Leadership: Operational Fixes vs. Strategic Bets](personal/two-lenses-of-leadership/index.md)
 - **`Jan 06, 2026`** — [How to Spot an Ineffective Manager or Leader](personal/spot-fake-leaders/index.md)
 - **`Aug 21, 2025`** — [10 Principles of Miyamoto Musashi](personal/miyamoto-musashi/index.md)

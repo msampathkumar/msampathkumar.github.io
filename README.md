@@ -6,7 +6,7 @@
 
 ## 📚 Published Articles & Technical Guides
 
-Below is a directory of all 46 articles published on the site, organized by topic:
+Below is a directory of all 47 articles published on the site, organized by topic:
 
 ### 🤖 Agent-to-Agent (A2A)
 
@@ -62,6 +62,7 @@ Below is a directory of all 46 articles published on the site, organized by topi
 
 ### 💡 Personal & Reflections
 
+- **`Dec 30, 2026`** — [My Thoughts on the Other Side of the Exciting AI Revolution](https://msampathkumar.github.io/writing/personal/other-side-of-ai-revolution/)
 - **`Jan 28, 2026`** — [The Two Lenses of Leadership: Operational Fixes vs. Strategic Bets](https://msampathkumar.github.io/writing/personal/two-lenses-of-leadership/)
 - **`Jan 06, 2026`** — [How to Spot an Ineffective Manager or Leader](https://msampathkumar.github.io/writing/personal/spot-fake-leaders/)
 - **`Aug 21, 2025`** — [10 Principles of Miyamoto Musashi](https://msampathkumar.github.io/writing/personal/miyamoto-musashi/)
